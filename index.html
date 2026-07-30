@@ -1,0 +1,2577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deka Lash Blog Topic & Keyword Strategy Report</title>
+  <style>
+    :root {
+      --ink: #19151b;
+      --muted: #665f68;
+      --line: #e6dfe6;
+      --soft: #f8f5f8;
+      --pink: #d1009b;
+      --pink-dark: #a40079;
+      --plum: #5e0a4e;
+      --lavender: #f3e7f1;
+      --green: #167a5b;
+      --green-soft: #e8f5f0;
+      --amber: #9a6400;
+      --amber-soft: #fff5dc;
+      --red: #a62b3a;
+      --red-soft: #fcecef;
+      --blue: #315f91;
+      --blue-soft: #edf4fb;
+      --white: #ffffff;
+      --shadow: 0 16px 48px rgba(50, 20, 43, 0.10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 88% 2%, rgba(209, 0, 155, 0.10), transparent 24rem),
+        linear-gradient(180deg, #fff 0, #fbf8fb 42rem, #fff 100%);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: var(--plum); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .page { max-width: 1480px; margin: 0 auto; padding: 0 36px 64px; }
+    .hero {
+      margin: 0 -36px;
+      padding: 64px max(36px, calc((100vw - 1480px) / 2 + 36px)) 54px;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 88% 18%, rgba(255,255,255,.16), transparent 18rem),
+        linear-gradient(120deg, #4a073e 0%, #7e075f 48%, #d1009b 100%);
+    }
+    .hero-inner { max-width: 1080px; }
+    .report-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding: 7px 12px;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,.09);
+    }
+    h1, h2, h3, h4 { margin-top: 0; line-height: 1.2; }
+    h1 { max-width: 940px; margin-bottom: 18px; font-size: clamp(36px, 5vw, 64px); letter-spacing: -.035em; }
+    .hero p { max-width: 900px; margin: 0; font-size: 19px; color: rgba(255,255,255,.88); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 30px; font-size: 13px; color: rgba(255,255,255,.8); }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: -28px 0 36px;
+      position: relative;
+      z-index: 2;
+    }
+    .stat {
+      min-height: 128px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+    .stat span { display: block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .stat strong { display: block; margin-top: 8px; color: var(--plum); font-size: 30px; line-height: 1.1; }
+    .stat small { display: block; margin-top: 8px; color: var(--muted); }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+      gap: 28px;
+      align-items: start;
+      margin-bottom: 40px;
+    }
+    .panel {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,.92);
+    }
+    .panel h2 { margin-bottom: 12px; font-size: 25px; color: var(--plum); }
+    .panel p { margin: 0 0 14px; color: var(--muted); }
+    .panel p:last-child { margin-bottom: 0; }
+    .legend { display: grid; gap: 12px; }
+    .legend-row { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: start; font-size: 14px; }
+    .legend-row p { margin: 0; }
+    .callout {
+      margin: 22px 0 0;
+      padding: 18px 20px;
+      border-left: 4px solid var(--pink);
+      border-radius: 0 12px 12px 0;
+      background: var(--lavender);
+      color: var(--plum);
+    }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 44px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--white);
+    }
+    .toc a {
+      padding: 9px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--plum);
+      background: var(--lavender);
+    }
+    .section-block { margin: 54px 0; }
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 24px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--plum);
+    }
+    .section-heading h2 { margin: 0; color: var(--plum); font-size: 32px; }
+    .eyebrow { margin: 0 0 6px; color: var(--pink-dark); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .location-metrics { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; color: var(--muted); font-size: 13px; }
+    .location-metrics strong { color: var(--ink); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--white); }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 13px 14px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    th { color: var(--muted); background: var(--soft); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover td { background: #fcfafc; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .portfolio-table td { font-size: 13px; }
+    .portfolio-table td:nth-child(4) { min-width: 300px; }
+    .portfolio-table td:nth-child(5) { min-width: 150px; }
+    .portfolio-table td:nth-child(6) { min-width: 360px; }
+    .secondary-keywords { display: flex; flex-wrap: wrap; gap: 6px; }
+    .secondary-keywords span {
+      padding: 4px 7px;
+      border-radius: 999px;
+      background: var(--lavender);
+      color: var(--plum);
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .bars { display: grid; gap: 14px; }
+    .bar-row { display: grid; gap: 6px; }
+    .bar-label { display: flex; justify-content: space-between; gap: 20px; font-size: 13px; }
+    .bar-label strong { color: var(--plum); font-variant-numeric: tabular-nums; }
+    .bar-track { height: 11px; overflow: hidden; border-radius: 999px; background: #eee7ed; }
+    .bar-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--plum), var(--pink)); }
+    .location-section { margin: 64px 0; }
+    .topic-card {
+      margin: 0 0 32px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--white);
+      box-shadow: 0 10px 32px rgba(59, 24, 50, .07);
+    }
+    .topic-header { display: flex; justify-content: space-between; align-items: start; gap: 24px; }
+    .topic-header h3 { max-width: 980px; margin: 7px 0 0; font-size: 28px; color: var(--plum); }
+    .topic-kicker { display: flex; flex-wrap: wrap; gap: 8px; }
+    .topic-kicker span {
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: var(--lavender);
+      color: var(--plum);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .topic-summary {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 24px 0;
+    }
+    .topic-summary > div { padding: 14px; border-radius: 12px; background: var(--soft); }
+    .topic-summary .label { display: block; margin-bottom: 5px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+    .topic-summary strong { color: var(--ink); font-size: 14px; }
+    .rationale { margin: 0 0 22px; padding: 20px 22px; border-left: 4px solid var(--pink); background: var(--lavender); }
+    .rationale h4 { margin-bottom: 8px; color: var(--plum); font-size: 16px; }
+    .rationale p { margin: 0; color: #4d3449; }
+    .keyword-table { min-width: 640px; }
+    .keyword-table td { font-size: 12.5px; }
+    .keyword-table td.keyword { min-width: 190px; }
+    .role, .assessment, .alignment, .rank {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .role { padding: 5px 8px; font-size: 10px; text-transform: uppercase; letter-spacing: .05em; }
+    .role.primary { color: var(--white); background: var(--plum); }
+    .role.secondary { color: var(--plum); background: var(--lavender); }
+    .assessment { margin: 0 7px 4px 0; padding: 4px 8px; font-size: 10px; text-transform: uppercase; letter-spacing: .04em; }
+    .assessment.core { color: var(--white); background: var(--plum); }
+    .assessment.support { color: var(--green); background: var(--green-soft); }
+    .assessment.local { color: var(--blue); background: var(--blue-soft); }
+    .assessment.commercial { color: var(--amber); background: var(--amber-soft); }
+    .assessment.context { color: #6c5584; background: #f1ebf7; }
+    .assessment.risk { color: var(--red); background: var(--red-soft); }
+    .reason { color: var(--muted); }
+    .alignment { padding: 7px 10px; font-size: 11px; }
+    .alignment.good { color: var(--green); background: var(--green-soft); }
+    .alignment.watch { color: var(--amber); background: var(--amber-soft); }
+    .alignment.risk { color: var(--red); background: var(--red-soft); }
+    .rank { min-width: 46px; padding: 4px 7px; font-size: 11px; }
+    .rank-top { color: var(--green); background: var(--green-soft); }
+    .rank-mid { color: var(--blue); background: var(--blue-soft); }
+    .rank-watch { color: var(--amber); background: var(--amber-soft); }
+    .rank-low { color: var(--red); background: var(--red-soft); }
+    @media (max-width: 1100px) {
+      .summary-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .topic-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .intro-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .page { padding: 0 16px 40px; }
+      .hero { margin: 0 -16px; padding: 48px 20px 48px; }
+      .summary-grid { grid-template-columns: 1fr 1fr; margin-top: -22px; }
+      .stat { min-height: 108px; }
+      .section-heading, .topic-header { align-items: start; flex-direction: column; }
+      .location-metrics { justify-content: flex-start; }
+      .topic-card { padding: 22px 16px; margin-left: -4px; margin-right: -4px; }
+      .topic-header h3 { font-size: 23px; }
+      .topic-summary { grid-template-columns: 1fr 1fr; }
+    }
+    @media print {
+      body { background: #fff; }
+      .page { max-width: none; padding: 0; }
+      .hero { margin: 0; padding: 36px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .summary-grid { margin-top: 18px; }
+      .stat, .topic-card { box-shadow: none; break-inside: avoid; }
+      .topic-card { page-break-before: always; }
+      .toc { display: none; }
+      .table-wrap { overflow: visible; }
+      .keyword-table { min-width: 0; font-size: 9px; }
+      th, td { padding: 6px; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <span class="report-label">Client strategy report</span>
+        <h1>Deka Lash Blog Topic &amp; Keyword Strategy</h1>
+        <p>
+          A title-by-title analysis of the 15 proposed blog topics across Wexford,
+          Washington, and Greentree, including the keywords used, search demand,
+          current local-search rank, and the strategic reason for each content choice.
+        </p>
+        <div class="hero-meta">
+          <span>Prepared July 31, 2026</span>
+          <span>Data source: SEO keyword-demand and local-rank data</span>
+          <span>Report query and export: July 30, 2026</span>
+          <span>Latest available local-rank snapshots</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="summary-grid" aria-label="Portfolio summary">
+      <div class="stat"><span>Blog topics</span><strong>15</strong><small>Five per location</small></div>
+      <div class="stat"><span>Selected keywords</span><strong>135</strong><small>Primary and supporting terms</small></div>
+      <div class="stat"><span>Combined service demand</span><strong>75,637</strong><small>Across the 15 service pools</small></div>
+      <div class="stat"><span>Current top-10 coverage</span><strong>93</strong><small>56 keywords rank in the top 3</small></div>
+    </section>
+
+    <section class="intro-grid">
+      <div class="panel">
+        <h2>Executive interpretation</h2>
+        <p>
+          The content plan intentionally covers different stages of the customer
+          journey: problem recognition, first-visit preparation, comparisons,
+          aftercare, and longevity. That variety prevents every post from reading
+          like the same service page and creates more entry points from search.
+        </p>
+        <p>
+          The strongest near-term opportunity is to publish topics where Deka Lash
+          already has top-10 local visibility and use the blog to deepen relevance
+          and conversion. The second opportunity is to build authority for high-demand
+          services that currently sit outside the top 20.
+        </p>
+        <div class="callout">
+          <strong>Important:</strong> the demand and rank columns answer different
+          questions. Demand estimates the size of the search opportunity. Local rank
+          shows current visibility. A high-demand keyword with a 20+ rank is an
+          opportunity, not a current strength.
+        </div>
+        <div class="callout data-timing">
+          <strong>Keyword-data timing:</strong>
+          Greentree’s latest completed keyword-selection process is from June 5,
+          2026; Wexford’s is from June 6, 2026; and Washington’s is from July 28,
+          2026. The report query and export were completed on July 30, 2026.
+        </div>
+      </div>
+      <div class="panel">
+        <h2>How to read the keyword tables</h2>
+        <div class="legend">
+          <div class="legend-row"><span class="assessment core">Core</span><p>Primary topic anchor for the page.</p></div>
+          <div class="legend-row"><span class="assessment support">Support</span><p>Relevant service synonym or long-tail variation.</p></div>
+          <div class="legend-row"><span class="assessment local">Local</span><p>“Near me” or salon-local intent; use with genuine location context.</p></div>
+          <div class="legend-row"><span class="assessment commercial">Commercial</span><p>Price or cost intent; requires current approved information.</p></div>
+          <div class="legend-row"><span class="assessment context">Context</span><p>Useful for troubleshooting, DIY contrast, or education.</p></div>
+          <div class="legend-row"><span class="assessment risk">Review</span><p>Product, malformed, combo, or adjacent-service term that should not drive the article.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Report sections">
+      <a href="#portfolio-overview">Portfolio overview</a>
+      <a href="#demand-comparison">Demand comparison</a>
+      <a href="#deka-lash-wexford">Wexford</a><a href="#deka-lash-washington">Washington</a><a href="#deka-lash-greentree">Greentree</a>
+    </nav>
+
+    <section class="section-block" id="portfolio-overview">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">All proposed topics</p>
+          <h2>Portfolio overview</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="portfolio-table">
+          <thead>
+            <tr>
+              <th>Location</th>
+              <th>Service</th>
+              <th>Template</th>
+              <th>Topic title</th>
+              <th>Primary keyword</th>
+              <th>Secondary keywords</th>
+              <th class="num">Service demand</th>
+            </tr>
+          </thead>
+          <tbody>
+      <tr>
+        <td>Wexford</td>
+        <td>Brow Tint</td>
+        <td>Concern matcher</td>
+        <td><a href="#deka-lash-wexford-brow-tint">Light or Patchy Brows? How Brow Tint Gives a Fuller Look</a></td>
+        <td><strong>brow tint</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>good brow tint</span><span>lash brow tint</span><span>professional brow tint</span><span>best brow tint</span><span>blonde brow tint</span><span>salon brow tint</span><span>eyebrow tint</span><span>best eyebrow tint</span>
+          </div>
+        </td>
+        <td class="num">8,299</td>
+      </tr>
+    
+      <tr>
+        <td>Wexford</td>
+        <td>Lash Tint</td>
+        <td>Aftercare guide</td>
+        <td><a href="#deka-lash-wexford-lash-tint">Lash Tint Aftercare: What to Do (and Avoid) First 48 Hours</a></td>
+        <td><strong>eyelash tint</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>eyelash and tint</span><span>lash lift and lash tint</span><span>brown lash tint</span><span>eyebrow lash tint</span><span>eyelash lift and tint</span><span>brown eyelash tint</span><span>eyelash curl and tint</span><span>eyebrow and lash tint</span>
+          </div>
+        </td>
+        <td class="num">5,264</td>
+      </tr>
+    
+      <tr>
+        <td>Wexford</td>
+        <td>Brow Lamination</td>
+        <td>Longevity guide</td>
+        <td><a href="#deka-lash-wexford-brow-lamination">Brow Lamination: Honest Timeline (6–8 Weeks) and How to Make It Last</a></td>
+        <td><strong>brow lamination</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>bad brow lamination</span><span>brow lamination after 1 week</span><span>brow lamination near me</span><span>eyebrow lamination</span><span>eyebrow lamination cost</span><span>eyebrow lamination near me</span><span>laminatedbrows</span><span>laminated brows</span><span>laminated eyebrows</span>
+          </div>
+        </td>
+        <td class="num">2,243</td>
+      </tr>
+    
+      <tr>
+        <td>Wexford</td>
+        <td>Lash Lift</td>
+        <td>New-client guide</td>
+        <td><a href="#deka-lash-wexford-lash-lift">Nervous About Your First Lash Lift? What to Expect &amp; How to Prep</a></td>
+        <td><strong>eyelash lift</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>eyelash lift near me</span><span>eyelash lift salon near me</span><span>eyelash perm</span><span>korean lash lift</span><span>korean lash lift near me</span><span>lash lift</span><span>lash lift salon</span><span>lash lift salon near me</span>
+          </div>
+        </td>
+        <td class="num">4,197</td>
+      </tr>
+    
+      <tr>
+        <td>Wexford</td>
+        <td>Brow Shaping</td>
+        <td>Comparison guide</td>
+        <td><a href="#deka-lash-wexford-brow-shaping">Brow Shaping vs Microblading: Which Fits Busy Wexford Schedules</a></td>
+        <td><strong>best eyebrow shape male</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>best male eyebrow shape</span><span>brow plucking</span><span>brow shaping</span><span>brow shaping for men</span><span>brow shaping men</span><span>eyebrow shapes</span><span>eyebrow shaping near me</span><span>man brow shaping</span><span>men eyebrow shape</span>
+          </div>
+        </td>
+        <td class="num">2,964</td>
+      </tr>
+    
+      <tr>
+        <td>Washington</td>
+        <td>Microneedling</td>
+        <td>Concern matcher</td>
+        <td><a href="#deka-lash-washington-microneedling">Pitted Acne Scars: Is Microneedling the Right Fix for You?</a></td>
+        <td><strong>microneedling</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>rf microneedling</span><span>microneedling with radiofrequency</span><span>micro needle rf</span><span>microneedling pen</span><span>microneedling for wrinkles</span><span>microneedling serums</span><span>microneedling at home</span>
+          </div>
+        </td>
+        <td class="num">1,560</td>
+      </tr>
+    
+      <tr>
+        <td>Washington</td>
+        <td>Brow Tint</td>
+        <td>Comparison guide</td>
+        <td><a href="#deka-lash-washington-brow-tint">Brow Tint vs Microblading: Which Is Right for You?</a></td>
+        <td><strong>eyebrow tint</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>eyebrow and tint</span><span>brow thread</span><span>vibrowlash tint</span><span>brow tint</span><span>brow tinting</span><span>rectofil brow tint</span><span>good brow tint</span><span>lash brow tint</span>
+          </div>
+        </td>
+        <td class="num">1,322</td>
+      </tr>
+    
+      <tr>
+        <td>Washington</td>
+        <td>Lash Tint</td>
+        <td>Aftercare guide</td>
+        <td><a href="#deka-lash-washington-lash-tint">Lash Tint Aftercare: What to Do in the First 48 Hours</a></td>
+        <td><strong>before after eyelash tint</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>before after lash tint</span><span>eyelash and tint</span><span>eyelash dye</span><span>eyelash tint</span><span>eyelash tint cost</span><span>eyelash tint dye</span><span>eyelash tinting near me</span><span>eyelash tinting salon near me</span><span>eyelash tint price</span>
+          </div>
+        </td>
+        <td class="num">874</td>
+      </tr>
+    
+      <tr>
+        <td>Washington</td>
+        <td>Dermal Filler</td>
+        <td>New-client guide</td>
+        <td><a href="#deka-lash-washington-dermal-filler">Nervous About Dermal Filler? What to Expect at Your First Visit</a></td>
+        <td><strong>dermal fillers for marionette lines</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>dermal fillers for men</span><span>dermal fillers for nasolabial folds</span><span>dermal fillers jawline</span><span>dermal fillers smile lines</span><span>dermal fillers under eyes</span><span>dermal fillers under eyes cost</span><span>hyaluronic acid dermal filler</span><span>jaw dermal filler</span>
+          </div>
+        </td>
+        <td class="num">490</td>
+      </tr>
+    
+      <tr>
+        <td>Washington</td>
+        <td>RF Microneedling</td>
+        <td>Longevity guide</td>
+        <td><a href="#deka-lash-washington-rf-microneedling">RF Microneedling: How Long Results Last (3–24 Months) and What Helps</a></td>
+        <td><strong>microneedling</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>rf microneedling</span><span>microneedling with radiofrequency</span><span>micro needle rf</span><span>micro needle radio frequency</span><span>microneedling pen</span><span>collagen induction microneedling</span>
+          </div>
+        </td>
+        <td class="num">1,460</td>
+      </tr>
+    
+      <tr>
+        <td>Greentree</td>
+        <td>Brow Tint</td>
+        <td>Longevity guide</td>
+        <td><a href="#deka-lash-greentree-brow-tint">Brow Tint Lifespan: Real Timeline (3–6 Weeks) and Care</a></td>
+        <td><strong>brow tint</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>eyebrow tint</span><span>brow tinting near me</span><span>eyebrow and tint</span><span>brow tint salon near me</span><span>brow lamination and tint</span><span>eyebrow tinting near me</span><span>eyelash tint</span><span>tinting</span>
+          </div>
+        </td>
+        <td class="num">18,704</td>
+      </tr>
+    
+      <tr>
+        <td>Greentree</td>
+        <td>Lash Lift</td>
+        <td>Concern matcher</td>
+        <td><a href="#deka-lash-greentree-lash-lift">Straight Lashes Won&#039;t Curl? Is a Lash Lift the Fix for You</a></td>
+        <td><strong>salon lash lift</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>eyelash lift</span><span>korean lash lift</span><span>lash lift and lash tint</span><span>eyelash lift and tint</span><span>lash &amp; lift</span><span>eyelash lift near me</span><span>lash lift salon</span><span>classic lash extensions</span>
+          </div>
+        </td>
+        <td class="num">10,819</td>
+      </tr>
+    
+      <tr>
+        <td>Greentree</td>
+        <td>Brow Henna</td>
+        <td>Aftercare guide</td>
+        <td><a href="#deka-lash-greentree-brow-henna">Brow Henna Aftercare: First 48 Hours and 2-Week Plan</a></td>
+        <td><strong>henna eyebrows</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>henna brow dye</span><span>henna brow tint</span><span>henna eyebrow tint</span><span>henna tint for brows</span><span>henna eyebrows tint</span><span>eyebrows and henna</span><span>henna eyebrows near me</span><span>brow henna at home</span><span>natural brow henna</span>
+          </div>
+        </td>
+        <td class="num">1,786</td>
+      </tr>
+    
+      <tr>
+        <td>Greentree</td>
+        <td>Brow Shaping</td>
+        <td>Comparison guide</td>
+        <td><a href="#deka-lash-greentree-brow-shaping">Brow Shaping vs Microblading: Which Is Right for You?</a></td>
+        <td><strong>brow threading</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>brow plucking</span><span>brow shaping</span><span>brow trim</span><span>eyebrow shapes</span><span>eyebrow shaping near me</span><span>brows shaping</span><span>brow wax</span>
+          </div>
+        </td>
+        <td class="num">9,477</td>
+      </tr>
+    
+      <tr>
+        <td>Greentree</td>
+        <td>Brow Lamination</td>
+        <td>New-client guide</td>
+        <td><a href="#deka-lash-greentree-brow-lamination">Nervous About Brow Lamination? What to Expect &amp; How to Prepare</a></td>
+        <td><strong>brow lamination</strong></td>
+        <td>
+          <div class="secondary-keywords">
+            <span>brow lamination near me</span><span>eyebrow lamination</span><span>eyebrow lamination near me</span><span>laminatedbrows</span><span>laminated brows</span><span>brow lamination salon near me</span><span>laminated eyebrows</span><span>eyebrow lamination cost</span>
+          </div>
+        </td>
+        <td class="num">6,178</td>
+      </tr>
+    </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-block" id="demand-comparison">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Relative opportunity</p>
+          <h2>Service demand comparison</h2>
+        </div>
+      </div>
+      <div class="panel bars">
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Wexford · Brow Tint</span>
+          <strong>8,299</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Tint: 8,299 service demand">
+          <span style="width:44.37%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Wexford · Lash Tint</span>
+          <strong>5,264</strong>
+        </div>
+        <div class="bar-track" aria-label="Lash Tint: 5,264 service demand">
+          <span style="width:28.14%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Wexford · Brow Lamination</span>
+          <strong>2,243</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Lamination: 2,243 service demand">
+          <span style="width:11.99%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Wexford · Lash Lift</span>
+          <strong>4,197</strong>
+        </div>
+        <div class="bar-track" aria-label="Lash Lift: 4,197 service demand">
+          <span style="width:22.44%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Wexford · Brow Shaping</span>
+          <strong>2,964</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Shaping: 2,964 service demand">
+          <span style="width:15.85%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Washington · Microneedling</span>
+          <strong>1,560</strong>
+        </div>
+        <div class="bar-track" aria-label="Microneedling: 1,560 service demand">
+          <span style="width:8.34%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Washington · Brow Tint</span>
+          <strong>1,322</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Tint: 1,322 service demand">
+          <span style="width:7.07%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Washington · Lash Tint</span>
+          <strong>874</strong>
+        </div>
+        <div class="bar-track" aria-label="Lash Tint: 874 service demand">
+          <span style="width:4.67%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Washington · Dermal Filler</span>
+          <strong>490</strong>
+        </div>
+        <div class="bar-track" aria-label="Dermal Filler: 490 service demand">
+          <span style="width:2.62%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Washington · RF Microneedling</span>
+          <strong>1,460</strong>
+        </div>
+        <div class="bar-track" aria-label="RF Microneedling: 1,460 service demand">
+          <span style="width:7.81%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Greentree · Brow Tint</span>
+          <strong>18,704</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Tint: 18,704 service demand">
+          <span style="width:100.00%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Greentree · Lash Lift</span>
+          <strong>10,819</strong>
+        </div>
+        <div class="bar-track" aria-label="Lash Lift: 10,819 service demand">
+          <span style="width:57.84%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Greentree · Brow Henna</span>
+          <strong>1,786</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Henna: 1,786 service demand">
+          <span style="width:9.55%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Greentree · Brow Shaping</span>
+          <strong>9,477</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Shaping: 9,477 service demand">
+          <span style="width:50.67%"></span>
+        </div>
+      </div>
+    
+      <div class="bar-row">
+        <div class="bar-label">
+          <span>Greentree · Brow Lamination</span>
+          <strong>6,178</strong>
+        </div>
+        <div class="bar-track" aria-label="Brow Lamination: 6,178 service demand">
+          <span style="width:33.03%"></span>
+        </div>
+      </div>
+    </div>
+      <p class="callout">
+        Service demand is the combined search demand for the full qualifying
+        keyword pool mapped to that service at that location. It is a prioritization
+        signal and should not be read as guaranteed traffic to one blog.
+      </p>
+    </section>
+
+    
+      <section class="location-section" id="deka-lash-wexford">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Location portfolio</p>
+            <h2>Deka Lash Wexford</h2>
+          </div>
+          <div class="location-metrics">
+            <span><strong>5</strong> topics</span>
+            <span><strong>22,967</strong> combined service demand</span>
+            <span><strong>35</strong> selected keywords currently top 10</span>
+          </div>
+        </div>
+        
+    <article class="topic-card" id="deka-lash-wexford-brow-tint" data-location="Deka Lash Wexford">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Wexford</span>
+            <span>Brow Tint</span>
+            <span>Concern matcher</span>
+          </div>
+          <h3>Light or Patchy Brows? How Brow Tint Gives a Fuller Look</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>brow tint</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>8,299</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#1 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>8 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Starts from a recognizable customer concern, then connects that concern to the most relevant service. This is useful for consideration-stage searches where the reader knows the problem but may not yet know the treatment name. The topic uses “brow tint” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>good brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>professional brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#7</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>best brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>blonde brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>salon brow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#9</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>best eyebrow tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#9</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-wexford-lash-tint" data-location="Deka Lash Wexford">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Wexford</span>
+            <span>Lash Tint</span>
+            <span>Aftercare guide</span>
+          </div>
+          <h3>Lash Tint Aftercare: What to Do (and Avoid) First 48 Hours</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>eyelash tint</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>5,264</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#2 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>9 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Answers post-appointment questions and sets expectations for the first 48 hours. This supports trust, retention, and informational searches that often occur immediately before or after booking. The topic uses “eyelash tint” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>eyelash tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash and tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash lift and lash tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brown lash tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lash tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash lift and tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brown eyelash tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash curl and tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow and lash tint</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-wexford-brow-lamination" data-location="Deka Lash Wexford">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Wexford</span>
+            <span>Brow Lamination</span>
+            <span>Longevity guide</span>
+          </div>
+          <h3>Brow Lamination: Honest Timeline (6–8 Weeks) and How to Make It Last</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>brow lamination</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>2,243</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#3 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>8 of 10 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Addresses the high-intent questions “how long does it last?” and “how do I protect the result?” It reduces uncertainty around maintenance, value, and repeat-visit timing. The topic uses “brow lamination” as its primary search anchor and supports it with 9 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>brow lamination</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>bad brow lamination</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow lamination after 1 week</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow lamination near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lamination</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lamination cost</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lamination near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>laminatedbrows</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>laminated brows</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>laminated eyebrows</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-wexford-lash-lift" data-location="Deka Lash Wexford">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Wexford</span>
+            <span>Lash Lift</span>
+            <span>New-client guide</span>
+          </div>
+          <h3>Nervous About Your First Lash Lift? What to Expect &amp; How to Prep</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>eyelash lift</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>4,197</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#4 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>9 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Reduces first-visit anxiety by explaining preparation, procedure, recovery, and expectations. This is designed to move a cautious prospect closer to consultation or booking. The topic uses “eyelash lift” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>eyelash lift</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash lift near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash lift salon near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash perm</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>korean lash lift</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>korean lash lift near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash lift</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash lift salon</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash lift salon near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-wexford-brow-shaping" data-location="Deka Lash Wexford">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Wexford</span>
+            <span>Brow Shaping</span>
+            <span>Comparison guide</span>
+          </div>
+          <h3>Brow Shaping vs Microblading: Which Fits Busy Wexford Schedules</h3>
+        </div>
+        <span class="alignment risk">Needs revision</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>best eyebrow shape male</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>2,964</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#5 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>1 of 10 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Helps a reader choose between nearby solutions or service approaches. Comparison content captures decision-stage searches and creates a natural path to a consultation. The topic uses “best eyebrow shape male” as its primary search anchor and supports it with 9 related terms. Editorial assessment: The title compares brow shaping with microblading, while the primary keyword focuses specifically on male eyebrow shape. Either retitle around men’s brow shaping or select a comparison-focused primary keyword.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>best eyebrow shape male</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>best male eyebrow shape</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow plucking</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow shaping</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow shaping for men</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow shaping men</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow shapes</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow shaping near me</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>man brow shaping</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>men eyebrow shape</strong></td>
+                  <td class="num">77</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+      </section>
+    
+      <section class="location-section" id="deka-lash-washington">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Location portfolio</p>
+            <h2>Deka Lash Washington</h2>
+          </div>
+          <div class="location-metrics">
+            <span><strong>5</strong> topics</span>
+            <span><strong>5,706</strong> combined service demand</span>
+            <span><strong>17</strong> selected keywords currently top 10</span>
+          </div>
+        </div>
+        
+    <article class="topic-card" id="deka-lash-washington-microneedling" data-location="Deka Lash Washington">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Washington</span>
+            <span>Microneedling</span>
+            <span>Concern matcher</span>
+          </div>
+          <h3>Pitted Acne Scars: Is Microneedling the Right Fix for You?</h3>
+        </div>
+        <span class="alignment watch">Review overlap</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>microneedling</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>1,560</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#1 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>0 of 8 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Starts from a recognizable customer concern, then connects that concern to the most relevant service. This is useful for consideration-stage searches where the reader knows the problem but may not yet know the treatment name. The topic uses “microneedling” as its primary search anchor and supports it with 7 related terms. Editorial assessment: The acne-scar title is strong, but several supporting terms are RF microneedling variants. Keep this page focused on standard microneedling and route RF-specific intent to the separate RF article.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>microneedling</strong></td>
+                  <td class="num">36</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>rf microneedling</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling with radiofrequency</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>micro needle rf</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling pen</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling for wrinkles</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling serums</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling at home</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-washington-brow-tint" data-location="Deka Lash Washington">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Washington</span>
+            <span>Brow Tint</span>
+            <span>Comparison guide</span>
+          </div>
+          <h3>Brow Tint vs Microblading: Which Is Right for You?</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>eyebrow tint</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>1,322</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#2 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>7 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Helps a reader choose between nearby solutions or service approaches. Comparison content captures decision-stage searches and creates a natural path to a consultation. The topic uses “eyebrow tint” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>eyebrow tint</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow and tint</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow thread</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-mid">#9</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>vibrowlash tint</strong></td>
+                  <td class="num">20</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow tinting</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>rectofil brow tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>good brow tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-mid">#7</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash brow tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-washington-lash-tint" data-location="Deka Lash Washington">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Washington</span>
+            <span>Lash Tint</span>
+            <span>Aftercare guide</span>
+          </div>
+          <h3>Lash Tint Aftercare: What to Do in the First 48 Hours</h3>
+        </div>
+        <span class="alignment watch">Partial alignment</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>before after eyelash tint</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>874</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#3 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>10 of 10 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Answers post-appointment questions and sets expectations for the first 48 hours. This supports trust, retention, and informational searches that often occur immediately before or after booking. The topic uses “before after eyelash tint” as its primary search anchor and supports it with 9 related terms. Editorial assessment: The title is an aftercare guide, while the primary keyword is a before/after phrase. The article can support both, but an aftercare-focused primary term would create a cleaner intent match.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>before after eyelash tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>before after lash tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash and tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash dye</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tint</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tint cost</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tint dye</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tinting near me</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tinting salon near me</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tint price</strong></td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-washington-dermal-filler" data-location="Deka Lash Washington">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Washington</span>
+            <span>Dermal Filler</span>
+            <span>New-client guide</span>
+          </div>
+          <h3>Nervous About Dermal Filler? What to Expect at Your First Visit</h3>
+        </div>
+        <span class="alignment watch">Partial alignment</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>dermal fillers for marionette lines</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>490</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#4 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>0 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Reduces first-visit anxiety by explaining preparation, procedure, recovery, and expectations. This is designed to move a cautious prospect closer to consultation or booking. The topic uses “dermal fillers for marionette lines” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The title covers a general first visit, while the primary keyword is specific to marionette lines. Either narrow the article to marionette-line treatment or broaden the primary keyword.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>dermal fillers for marionette lines</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>dermal fillers for men</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>dermal fillers for nasolabial folds</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>dermal fillers jawline</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>dermal fillers smile lines</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>dermal fillers under eyes</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>dermal fillers under eyes cost</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>hyaluronic acid dermal filler</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>jaw dermal filler</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-washington-rf-microneedling" data-location="Deka Lash Washington">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Washington</span>
+            <span>RF Microneedling</span>
+            <span>Longevity guide</span>
+          </div>
+          <h3>RF Microneedling: How Long Results Last (3–24 Months) and What Helps</h3>
+        </div>
+        <span class="alignment risk">Cannibalization risk</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>microneedling</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>1,460</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#5 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>0 of 7 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Addresses the high-intent questions “how long does it last?” and “how do I protect the result?” It reduces uncertainty around maintenance, value, and repeat-visit timing. The topic uses “microneedling” as its primary search anchor and supports it with 6 related terms. Editorial assessment: This article and the standard Microneedling article both use “microneedling” as the primary keyword. Assign an RF-specific primary keyword here to keep the two pages distinct.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>microneedling</strong></td>
+                  <td class="num">36</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>rf microneedling</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling with radiofrequency</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>micro needle rf</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>micro needle radio frequency</strong></td>
+                  <td class="num">32</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>microneedling pen</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>collagen induction microneedling</strong></td>
+                  <td class="num">22</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+      </section>
+    
+      <section class="location-section" id="deka-lash-greentree">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Location portfolio</p>
+            <h2>Deka Lash Greentree</h2>
+          </div>
+          <div class="location-metrics">
+            <span><strong>5</strong> topics</span>
+            <span><strong>46,964</strong> combined service demand</span>
+            <span><strong>41</strong> selected keywords currently top 10</span>
+          </div>
+        </div>
+        
+    <article class="topic-card" id="deka-lash-greentree-brow-tint" data-location="Deka Lash Greentree">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Greentree</span>
+            <span>Brow Tint</span>
+            <span>Longevity guide</span>
+          </div>
+          <h3>Brow Tint Lifespan: Real Timeline (3–6 Weeks) and Care</h3>
+        </div>
+        <span class="alignment watch">Review support set</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>brow tint</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>18,704</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#1 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>6 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Addresses the high-intent questions “how long does it last?” and “how do I protect the result?” It reduces uncertainty around maintenance, value, and repeat-visit timing. The topic uses “brow tint” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The title and primary keyword align, but the supporting set includes brow lamination and eyelash tint terms. Those should be comparison-only or removed before final publication.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>brow tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow tinting near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow and tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow tint salon near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow lamination and tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow tinting near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>tinting</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-low">20+</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-greentree-lash-lift" data-location="Deka Lash Greentree">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Greentree</span>
+            <span>Lash Lift</span>
+            <span>Concern matcher</span>
+          </div>
+          <h3>Straight Lashes Won&#039;t Curl? Is a Lash Lift the Fix for You</h3>
+        </div>
+        <span class="alignment watch">Review support set</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>salon lash lift</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>10,819</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#2 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>9 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Starts from a recognizable customer concern, then connects that concern to the most relevant service. This is useful for consideration-stage searches where the reader knows the problem but may not yet know the treatment name. The topic uses “salon lash lift” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The title and primary intent align, but “classic lash extensions” is a different service and should only appear in a clearly labeled comparison section.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>salon lash lift</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash lift</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>korean lash lift</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash lift and lash tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash lift and tint</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash &amp; lift</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyelash lift near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>lash lift salon</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#1</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>classic lash extensions</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-greentree-brow-henna" data-location="Deka Lash Greentree">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Greentree</span>
+            <span>Brow Henna</span>
+            <span>Aftercare guide</span>
+          </div>
+          <h3>Brow Henna Aftercare: First 48 Hours and 2-Week Plan</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>henna eyebrows</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>1,786</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#3 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>10 of 10 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Answers post-appointment questions and sets expectations for the first 48 hours. This supports trust, retention, and informational searches that often occur immediately before or after booking. The topic uses “henna eyebrows” as its primary search anchor and supports it with 9 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>henna eyebrows</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>henna brow dye</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>henna brow tint</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>henna eyebrow tint</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>henna tint for brows</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-top">#2</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>henna eyebrows tint</strong></td>
+                  <td class="num">168</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrows and henna</strong></td>
+                  <td class="num">164</td>
+                  <td class="num"><span class="rank rank-mid">#7</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>henna eyebrows near me</strong></td>
+                  <td class="num">117</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow henna at home</strong></td>
+                  <td class="num">47</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>natural brow henna</strong></td>
+                  <td class="num">47</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-greentree-brow-shaping" data-location="Deka Lash Greentree">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Greentree</span>
+            <span>Brow Shaping</span>
+            <span>Comparison guide</span>
+          </div>
+          <h3>Brow Shaping vs Microblading: Which Is Right for You?</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>brow threading</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>9,477</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#4 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>7 of 8 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Helps a reader choose between nearby solutions or service approaches. Comparison content captures decision-stage searches and creates a natural path to a consultation. The topic uses “brow threading” as its primary search anchor and supports it with 7 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>brow threading</strong></td>
+                  <td class="num">262</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow plucking</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow shaping</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow trim</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow shapes</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-watch">#15</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow shaping near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brows shaping</strong></td>
+                  <td class="num">215</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow wax</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+    <article class="topic-card" id="deka-lash-greentree-brow-lamination" data-location="Deka Lash Greentree">
+      <div class="topic-header">
+        <div>
+          <div class="topic-kicker">
+            <span>Deka Lash Greentree</span>
+            <span>Brow Lamination</span>
+            <span>New-client guide</span>
+          </div>
+          <h3>Nervous About Brow Lamination? What to Expect &amp; How to Prepare</h3>
+        </div>
+        <span class="alignment good">Aligned</span>
+      </div>
+
+      <div class="topic-summary">
+        <div>
+          <span class="label">Primary keyword</span>
+          <strong>brow lamination</strong>
+        </div>
+        <div>
+          <span class="label">Service demand pool</span>
+          <strong>6,178</strong>
+        </div>
+        <div>
+          <span class="label">Service priority</span>
+          <strong>#5 at this location</strong>
+        </div>
+        <div>
+          <span class="label">Current top-10 coverage</span>
+          <strong>9 of 9 keywords</strong>
+        </div>
+      </div>
+
+      <div class="rationale">
+        <h4>Why this topic and keyword set</h4>
+        <p>Reduces first-visit anxiety by explaining preparation, procedure, recovery, and expectations. This is designed to move a cautious prospect closer to consultation or booking. The topic uses “brow lamination” as its primary search anchor and supports it with 8 related terms. Editorial assessment: The service, primary keyword, title, and template address the same core customer intent.</p>
+      </div>
+
+      
+    <div class="table-wrap">
+      <table class="keyword-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Keyword</th>
+            <th class="num">Demand</th>
+            <th class="num">Best local rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td><span class="role primary">Primary</span></td>
+                  <td class="keyword"><strong>brow lamination</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow lamination near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lamination</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lamination near me</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#4</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>laminatedbrows</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>laminated brows</strong></td>
+                  <td class="num">258</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>brow lamination salon near me</strong></td>
+                  <td class="num">215</td>
+                  <td class="num"><span class="rank rank-mid">#6</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>laminated eyebrows</strong></td>
+                  <td class="num">211</td>
+                  <td class="num"><span class="rank rank-mid">#5</span></td>
+                </tr>
+              
+                <tr>
+                  <td><span class="role secondary">Secondary</span></td>
+                  <td class="keyword"><strong>eyebrow lamination cost</strong></td>
+                  <td class="num">164</td>
+                  <td class="num"><span class="rank rank-top">#3</span></td>
+                </tr>
+              
+        </tbody>
+      </table>
+    </div>
+  
+    </article>
+  
+      </section>
+    
+  </main>
+</body>
+</html>
